@@ -1,0 +1,9 @@
+{
+  "invoice_id": "INV-QUAR-003",
+  "currency": "MYR",
+  "tin": "INVALID",
+  "tax_rate": "0.15",
+  "line_totals": [],
+  "declared_total": "100.00",
+  "has_po_match": false
+}

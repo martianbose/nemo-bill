@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": [
+    "invoice_id",
+    "currency",
+    "tin",
+    "tax_rate",
+    "line_totals",
+    "declared_total",
+    "has_po_match"
+  ],
+  "properties": {
+    "invoice_id": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "tin": {
+      "type": "string"
+    },
+    "tax_rate": {
+      "type": "string"
+    },
+    "line_totals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "declared_total": {
+      "type": "string"
+    },
+    "has_po_match": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "invoice_id": "INV-DRIFT-002",
+  "currency": "MYR",
+  "tin": "C20897540010",
+  "tax_rate": "0.08",
+  "line_totals": [
+    "100.00"
+  ],
+  "declared_total": "130.00",
+  "has_po_match": true
+}
