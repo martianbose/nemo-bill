@@ -1,0 +1,18 @@
+[
+  {
+    "id": "inv-001",
+    "currency": "MYR",
+    "lines": [{"qty": 2, "unit_price": 50.0}, {"qty": 1, "unit_price": 25.0}],
+    "tax": 7.5,
+    "total": 132.5,
+    "idempotency_key": "idem-001"
+  },
+  {
+    "id": "inv-002",
+    "currency": "MYR",
+    "lines": [{"qty": 3, "unit_price": 10.0}],
+    "tax": 1.8,
+    "total": 35.0,
+    "idempotency_key": "idem-002"
+  }
+]

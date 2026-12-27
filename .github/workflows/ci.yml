@@ -1,17 +1,18 @@
-name: CI
+name: ci
 
 on:
   push:
     branches: [main]
   pull_request:
+    branches: [main]
 
 jobs:
-  test:
+  evals:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.14"
-      - run: python3 -m venv .venv && .venv/bin/pip install --upgrade pip && .venv/bin/pip install -r requirements.txt pytest
-      - run: .venv/bin/pytest -v
+          python-version: "3.11"
+      - run: python3 -m unittest discover -s tests -v
+      - run: python3 evals/calibration_gate.py
