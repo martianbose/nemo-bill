@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository or reference the NeMo-Bill thesis work, please cite it using the metadata below."
+title: "Stochastic-to-Deterministic Resolution: Autonomous Agent Networks for Effortless End-to-End Billing Operations (NeMo-Bill)"
+authors:
+  - family-names: "Bose"
+    given-names: "Rajarshi"
+    affiliation: "Asia Pacific University of Technology & Innovation"
+type: software
+repository-code: "https://github.com/martianbose/nemo-bill"
+url: "https://github.com/martianbose/nemo-bill"
+license: "MIT"
+date-released: 2026-12-27
+keywords:
+  - autonomous-agents
+  - billing-operations
+  - document-understanding
+  - deterministic-validation
